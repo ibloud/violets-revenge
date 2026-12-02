@@ -4,6 +4,7 @@
 - Forensics examiner turned supernatural executioner.
 - Methodical, restrained, grief-driven.
 - Signature palette centered on violet, red, and morgue steel tones.
+- **Theme:** Dominique identifies [“Rapid Fire Regret” on Suno](https://suno.com/s/FypHWFpJzxr1IkyR) as Violet’s theme. This records the track’s role in her character design; it does not claim the audio is integrated into the game build or cleared for a particular distribution.
 
 ## The Guilty
 - Archetypes, not named individuals.
