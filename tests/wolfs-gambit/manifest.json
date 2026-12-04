@@ -1,0 +1,12 @@
+{
+  "name": "Violet’s Revenge · Wolf’s Gambit",
+  "description": "Chess and darts transport playtest with synthetic identities and optional test saves.",
+  "sizing": { "width": 640, "height": 680, "minWidth": 280 },
+  "resources": {
+    "/": { "content-type": "text/html; charset=utf-8" },
+    "/game.mjs": { "content-type": "text/javascript; charset=utf-8" },
+    "/encounter.mjs": { "content-type": "text/javascript; charset=utf-8" },
+    "/vendor/game-client.js": { "content-type": "text/javascript; charset=utf-8" },
+    "/assets/css/style.css": { "content-type": "text/css; charset=utf-8" }
+  }
+}
