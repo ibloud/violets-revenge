@@ -32,11 +32,13 @@ footer{display:flex;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;
 @media(max-width:25rem){.hero-actions .button{width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(forced-colors:active){#story,.hero-art img,.notice{border:1px solid CanvasText}}
+
+.evidence-visual{border:1px solid var(--line);border-radius:.7rem;background:#241b2e;padding:1rem;margin:1rem 0;color:var(--ink);max-width:100%}.evidence-visual dl{margin:.4rem 0}.evidence-visual dt{font-weight:700;color:var(--gold);margin-top:.65rem}.evidence-visual dd{margin:0;line-height:1.6}.evidence-visual figcaption{font-size:.9rem;color:var(--muted);margin-top:.75rem}.choices .case-close{background:transparent;border-color:var(--line);font-weight:500;margin-top:.4rem}.case-close-row{border-top:1px solid var(--line);padding-top:.65rem;margin-top:.65rem}.case-close-row button{width:100%}
 </style>
 </head>
 <body>
 <a class="skip" href="#story">Skip to the interactive file</a>
-<header class="site-header"><a class="wordmark" href="../">Violet’s Revenge</a><nav aria-label="Story navigation"><a href="#story">The file</a><a href="forensics-trail.ink">Ink source</a></nav></header>
+<header class="site-header"><a class="wordmark" href="../">Violet’s Revenge</a><nav aria-label="Story navigation"><a href="#story">The file</a><a href="https://ibloud.github.io/sitemap/">World Map</a><a href="forensics-trail.ink">Ink source</a></nav></header>
 <main>
 <section class="hero" aria-labelledby="title"><div class="hero-copy"><p class="eyebrow">Interactive narrative · Act I: The Examiner</p><h1 id="title">Violet’s Revenge <em>The Forensics Trail</em></h1><p>Three sources. One file. A short interactive story about evidence, inference and the discipline of leaving an unanswered question open.</p><div class="hero-actions"><a class="button primary" href="#story">Open the case file</a></div><p>No required account, purchase or timed choice.</p></div><figure class="hero-art"><img src="../violet-icon.jpeg" alt="Violet’s Revenge feather and scalpel emblem" decoding="async"><figcaption>The Examiner · Case file</figcaption></figure></section>
 <div class="notice"><strong>Story sample — not new canon.</strong> Built around the current Story Bible's constraints. The attack is not depicted; this sample does not add to or revise established events.</div>
@@ -122,6 +124,23 @@ const scenes = {
 };
 
 const sceneTitles = { opening: "Open the file", trail: "Examine the evidence", intake_record: "Intake record", witness_account: "Witness account", lab_note: "Laboratory note", finding: "The cautious finding" };
+const evidenceCards = {
+  opening: [["File status","Awaiting examination"],["Purpose","Establish what the record supports"]],
+  trail: [["Intake record","Date and source"],["Witness account","Observation, inference and a gap"],["Laboratory note","Result and method limits"]],
+  intake_record: [["Established","When the file entered the system; who logged it"],["Not established","Truth of every statement copied into the summary"],["Conclusion","Open"]],
+  witness_account: [["Reported","A clear memory"],["Gap","Part of the timeline is missing"],["Inference","A detail not directly observed"]],
+  lab_note: [["Observation","One narrow result"],["Method","Has stated limits"],["Unsupported","The broader story written around the result"]],
+  finding: [["Recorded","Directly documented information"],["Reported","The witness account"],["Inferred","Reasonable interpretation"],["Unresolved","Questions that remain open"]]
+};
+function renderEvidenceCard(sceneName) {
+  const card=document.createElement("figure");card.className="evidence-visual";
+  const list=document.createElement("dl");
+  for(const [label,value] of evidenceCards[sceneName]){
+    const term=document.createElement("dt"),detail=document.createElement("dd");term.textContent=label;detail.textContent=value;list.append(term,detail);
+  }
+  const caption=document.createElement("figcaption");caption.textContent="Schematic case-file card · drawn from this non-canon scene, not an actual case record.";
+  card.append(list,caption);return card;
+}
 function render(sceneName, moveFocus = false) {
   const scene = scenes[sceneName];
   if (!scene) {
@@ -144,8 +163,10 @@ function render(sceneName, moveFocus = false) {
     storyRoot.append(p);
   }
 
+  storyRoot.append(renderEvidenceCard(sceneName));
   const group = document.createElement("div");
   group.className = "choices";
+  let closeButton;
   for (const choice of scene.choices.filter(item => !item.show || item.show())) {
     const button = document.createElement("button");
     button.type = "button";
@@ -158,8 +179,9 @@ function render(sceneName, moveFocus = false) {
       }
       render(choice.next, true);
     });
-    group.append(button);
+    if(sceneName==="trail" && choice.next==="finding"){button.className="case-close";closeButton=button;}else group.append(button);
   }
+  if(closeButton){const closeRow=document.createElement("div");closeRow.className="case-close-row";closeRow.append(closeButton);group.append(closeRow);}
   storyRoot.append(group);
   status.textContent = sceneName === "finding"
     ? "Finding recorded · non-canon sample"
