@@ -34,6 +34,8 @@ footer{display:flex;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;
 @media(forced-colors:active){#story,.hero-art img,.notice{border:1px solid CanvasText}}
 
 .evidence-visual{border:1px solid var(--line);border-radius:.7rem;background:#241b2e;padding:1rem;margin:1rem 0;color:var(--ink);max-width:100%}.evidence-visual dl{margin:.4rem 0}.evidence-visual dt{font-weight:700;color:var(--gold);margin-top:.65rem}.evidence-visual dd{margin:0;line-height:1.6}.evidence-visual figcaption{font-size:.9rem;color:var(--muted);margin-top:.75rem}.choices .case-close{background:transparent;border-color:var(--line);font-weight:500;margin-top:.4rem}.case-close-row{border-top:1px solid var(--line);padding-top:.65rem;margin-top:.65rem}.case-close-row button{width:100%}
+
+.forensic-manga{margin:1.25rem 0;border:1px solid var(--line);border-radius:.8rem;overflow:hidden;background:var(--panel2);max-width:36rem}.forensic-manga img{display:block;width:100%;height:auto}.forensic-manga figcaption{font-size:.9rem;color:var(--muted);padding:.6rem .9rem;line-height:1.5}
 </style>
 </head>
 <body>
@@ -138,7 +140,7 @@ function renderEvidenceCard(sceneName) {
   for(const [label,value] of evidenceCards[sceneName]){
     const term=document.createElement("dt"),detail=document.createElement("dd");term.textContent=label;detail.textContent=value;list.append(term,detail);
   }
-  const caption=document.createElement("figcaption");caption.textContent="Schematic case-file card · drawn from this non-canon scene, not an actual case record.";
+  const caption=document.createElement("figcaption");caption.textContent="Evidence summary · derived from this non-canon scene, not an actual case record.";
   card.append(list,caption);return card;
 }
 function render(sceneName, moveFocus = false) {
@@ -163,6 +165,12 @@ function render(sceneName, moveFocus = false) {
     storyRoot.append(p);
   }
 
+  if (sceneName === "opening" || sceneName === "trail") {
+    const art=document.createElement("figure");art.className="forensic-manga";
+    const img=document.createElement("img");img.src="story-art/forensics-violet.webp";img.alt="Violet, a Black woman with tightly curled dark hair and Victorian clothing, examines a file at her desk.";img.width=645;img.height=580;img.decoding="async";
+    const caption=document.createElement("figcaption");caption.textContent="Violet examines the file · approved manga concept; the written evidence cards are authoritative.";
+    img.addEventListener("error",()=>{art.hidden=true;});art.append(img,caption);storyRoot.append(art);
+  }
   storyRoot.append(renderEvidenceCard(sceneName));
   const group = document.createElement("div");
   group.className = "choices";
