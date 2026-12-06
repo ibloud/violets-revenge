@@ -6,42 +6,45 @@
 <meta name="theme-color" content="#100b16">
 <title>Violet's Revenge: The Forensics Trail — Interactive Story</title>
 <style>
-:root{color-scheme:dark;--bg:#08070b;--panel:#15101c;--panel2:#20172a;--ink:#e8deef;--muted:#b8a8c6;--violet:#c77dff;--gold:#f1c40f;--line:#554163}
-*{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at top,#24132e 0,#08070b 58%);color:var(--ink);font:17px/1.7 Georgia,"Times New Roman",serif;min-height:100vh}
-main{max-width:780px;margin:auto;padding:24px 16px 56px}
-header{border:1px solid var(--line);border-top:4px solid var(--gold);background:rgba(21,16,28,.92);padding:22px;margin-bottom:16px}
-.eyebrow{font:700 .75rem/1.4 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
-h1{font-size:clamp(1.8rem,5vw,2.7rem);line-height:1.15;margin:.45rem 0 .7rem;color:#ead7ff}
-header p{margin:.5rem 0;color:var(--muted)}
-.notice{border-left:3px solid var(--violet);background:#1a1423;padding:12px 14px;font: .9rem/1.55 system-ui,sans-serif;color:#d7c9e5}
-#story{background:rgba(21,16,28,.95);border:1px solid var(--line);padding:clamp(18px,4vw,32px);min-height:300px}
-#story h2{color:var(--violet);font-size:1.4rem;line-height:1.25}
-#story p{white-space:pre-line}
-.choices{display:grid;gap:10px;margin-top:24px}
-button,.back{font:600 1rem/1.4 system-ui,sans-serif;color:var(--ink);background:var(--panel2);border:1px solid #80649a;border-radius:7px;padding:13px 15px;min-height:48px;text-align:left;cursor:pointer}
-button:hover,.back:hover{background:#33233f;border-color:var(--violet)}
-button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px;font: .9rem/1.5 system-ui,sans-serif}
-a{color:#dfb6ff}
-.status{color:var(--muted);font: .82rem/1.5 system-ui,sans-serif;margin-bottom:12px}
-#error{display:none;border:1px solid #9d4856;background:#28121a;padding:14px;margin-top:12px;font: .9rem/1.5 system-ui,sans-serif}
-@media(max-width:520px){main{padding:12px 10px 36px}header{padding:17px}#story{padding:17px}}
+:root{color-scheme:dark;--bg:#08070b;--panel:#15101c;--panel2:#20172a;--ink:#f4ebf7;--muted:#d1c1dc;--violet:#d7b4ff;--gold:#f1c40f;--line:#806b92;--paper:#e9dfcd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at top,#24132e 0,#08070b 58%);color:var(--ink);font:1.125rem/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
+a{color:var(--violet);text-underline-offset:.2em;overflow-wrap:anywhere}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:4px}.skip{position:absolute;top:-100px;left:1rem;padding:.75rem;background:var(--panel);z-index:10}.skip:focus{top:0}
+.site-header,main{width:min(100% - 2rem,68rem);margin-inline:auto}.site-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1rem;padding-block:.85rem;border-bottom:1px solid var(--line)}.site-header a{display:inline-flex;align-items:center;min-height:3rem}.wordmark{color:var(--paper);font-weight:700;text-decoration:none}.site-header nav{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font-size:1rem}
+main{padding-bottom:3rem}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(1rem,3vw,2.5rem);align-items:center;padding-block:clamp(1.5rem,4vw,3rem)}
+.hero>div{min-width:0}.eyebrow{font:650 .85rem/1.5 system-ui,sans-serif;letter-spacing:.045em;text-transform:uppercase;color:var(--gold);margin:0 0 .65rem}
+h1,h2{font-family:Georgia,"Times New Roman",serif;color:var(--paper);font-weight:500;overflow-wrap:break-word;letter-spacing:normal}
+h1{font-size:clamp(2.65rem,6vw,4.8rem);line-height:1.06;margin:.4rem 0 1.25rem}h1 em{display:block;font-style:italic;color:var(--violet);font-size:.75em;line-height:1.2;margin-top:.2em}
+.hero-copy>p:not(.eyebrow){max-width:54ch;color:var(--muted);margin:.8rem 0}.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-block:1.25rem}
+.hero-art{margin:0;max-width:20rem;width:100%;justify-self:center;text-align:center}.hero-art img{display:block;width:100%;height:auto;max-height:22rem;object-fit:contain;border:1px solid var(--line);border-radius:1rem;background:var(--panel)}.hero-art figcaption{color:var(--muted);font-size:.95rem;margin-top:.5rem}
+.button,button,.back{font:600 1rem/1.4 system-ui,sans-serif;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:.65rem;padding:.75rem 1rem;min-height:3rem;text-align:left;cursor:pointer}.button{display:inline-flex;align-items:center;text-decoration:none}.primary{background:var(--paper);color:#24132e;border-color:var(--paper)}button:hover,.back:hover,.button:not(.primary):hover{background:#33233f;border-color:var(--violet)}
+.notice{max-width:72ch;border-left:3px solid var(--violet);background:var(--panel);padding:.85rem 1rem;color:var(--muted);font-size:1rem;line-height:1.55;margin:0 auto 1.25rem}
+.case-file{max-width:72ch;margin-inline:auto;scroll-margin-top:1rem}
+#story{background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:clamp(1.15rem,3vw,2rem);min-height:16rem}
+#story h2{color:var(--violet);font-size:clamp(1.65rem,3vw,2.2rem);line-height:1.25;margin:0 0 1rem}
+#story p{white-space:pre-line;max-width:64ch;margin:.75rem 0}
+.choices{display:grid;grid-template-columns:minmax(0,1fr);gap:.6rem;margin-top:1.5rem}.choices button{overflow-wrap:anywhere;width:100%}
+.status{color:var(--muted);font:1rem/1.5 system-ui,sans-serif;margin:.65rem 0}
+footer{display:flex;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;margin:1.5rem auto 0;max-width:72ch;border-top:1px solid var(--line);padding-top:.75rem;font:1rem/1.5 system-ui,sans-serif}footer a{display:inline-flex;align-items:center;min-height:3rem}
+#error{border:1px solid #9d4856;background:#28121a;padding:.85rem;margin-top:.75rem;font:1rem/1.5 system-ui,sans-serif}[hidden]{display:none!important}
+@media(min-width:48rem){.hero{grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr)}}
+@media(max-width:47.99rem){.hero-art{max-width:13rem;justify-self:start}.hero-art figcaption{text-align:left}}
+@media(max-width:25rem){.hero-actions .button{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(forced-colors:active){#story,.hero-art img,.notice{border:1px solid CanvasText}}
 </style>
 </head>
 <body>
+<a class="skip" href="#story">Skip to the interactive file</a>
+<header class="site-header"><a class="wordmark" href="../">Violet’s Revenge</a><nav aria-label="Story navigation"><a href="#story">The file</a><a href="forensics-trail.ink">Ink source</a></nav></header>
 <main>
-<header>
-<div class="eyebrow">Interactive narrative · Act I: The Examiner</div>
-<h1>Violet's Revenge: The Forensics Trail</h1>
-<p>A short branching story about evidence, inference, and the discipline of leaving an unanswered question open.</p>
+<section class="hero" aria-labelledby="title"><div class="hero-copy"><p class="eyebrow">Interactive narrative · Act I: The Examiner</p><h1 id="title">Violet’s Revenge <em>The Forensics Trail</em></h1><p>Three sources. One file. A short interactive story about evidence, inference and the discipline of leaving an unanswered question open.</p><div class="hero-actions"><a class="button primary" href="#story">Open the case file</a></div><p>No required account, purchase or timed choice.</p></div><figure class="hero-art"><img src="../violet-icon.jpeg" alt="Violet’s Revenge feather and scalpel emblem" decoding="async"><figcaption>The Examiner · Case file</figcaption></figure></section>
 <div class="notice"><strong>Story sample — not new canon.</strong> Built around the current Story Bible's constraints. The attack is not depicted; this sample does not add to or revise established events.</div>
-</header>
-<div class="status" id="status" aria-live="polite">Loading the Ink story…</div>
-<section id="story" aria-live="polite" aria-label="Interactive story">
+<div class="case-file"><p class="status" id="status" role="status">Preparing the interactive file…</p>
+<section id="story" aria-label="Interactive story">
 <p>Preparing the file…</p>
 </section>
-<div id="error" role="alert" hidden></div>
+<div id="error" role="alert" hidden></div></div>
 <footer>
 <a href="../">← Back to Violet's Revenge</a>
 <a href="forensics-trail.ink">Read the Ink source</a>
@@ -118,7 +121,8 @@ const scenes = {
   }
 };
 
-function render(sceneName) {
+const sceneTitles = { opening: "Open the file", trail: "Examine the evidence", intake_record: "Intake record", witness_account: "Witness account", lab_note: "Laboratory note", finding: "The cautious finding" };
+function render(sceneName, moveFocus = false) {
   const scene = scenes[sceneName];
   if (!scene) {
     status.textContent = "Story error.";
@@ -129,6 +133,10 @@ function render(sceneName) {
   if (scene.onEnter) scene.onEnter();
   storyRoot.replaceChildren();
   error.hidden = true;
+  const heading = document.createElement("h2");
+  heading.tabIndex = -1;
+  heading.textContent = sceneTitles[sceneName];
+  storyRoot.append(heading);
 
   for (const item of scene.paragraphs) {
     const p = document.createElement("p");
@@ -148,14 +156,15 @@ function render(sceneName) {
         reviewed.witness = false;
         reviewed.lab = false;
       }
-      render(choice.next);
+      render(choice.next, true);
     });
     group.append(button);
   }
   storyRoot.append(group);
   status.textContent = sceneName === "finding"
     ? "Finding recorded · non-canon sample"
-    : "Choose a path through the file.";
+    : sceneName === "opening" ? "Ready to examine the file." : "Sources reviewed: " + Object.values(reviewed).filter(Boolean).length + " of 3.";
+  if (moveFocus) heading.focus();
 }
 
 render("opening");
