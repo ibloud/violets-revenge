@@ -1,12 +1,14 @@
 # Violet's Revenge — Narrative Game and Series-Arc Roadmap
 
-**Status:** working roadmap for project-lead review; proposal, not canon  
-**Date:** 2026-10-11  
-**Supersedes:** the earlier version of this file (historical milestone + arcade gates are retained below)  
-**Branch / PR:** `phase/violets-revenge-card-demo-scope`, draft PR #50 (not merged, not deployed)  
-**Verified against:** branch head `8b9ed0e`, by reading source and docs.  
-**No browser or test run was performed for this document.**  
-**Implementer:** written to be executed by ChatGPT (or any contributor) one task card at a time. See §1.  
+> **Historical proposal, reviewed 12 December 2026.** The implementation inventory below describes the earlier branch. For current behavior see the [demo](../demo/index.html), [case data](../demo/data/cases.json) and [story](../story/index.html). The existing Casebook tutorial and evidence gate already have an implementation. Use the [current demo scope](VIOLETS-REVENGE-CARD-DEMO-SCOPE.md) for its limits. The series arc and arcade proposals still need project-lead review. This record grants no canon, licensing or release approval.
+
+**Status:** working roadmap for project-lead review; proposal, not canon
+**Date:** 2026-10-11
+**Supersedes:** the earlier version of this file (historical milestone + arcade gates are retained below)
+**Branch / PR:** `phase/violets-revenge-card-demo-scope`, draft PR #50 (not merged, not deployed)
+**Verified against:** branch head `8b9ed0e`, by reading source and docs.
+**No browser or test run was performed for this document.**
+**Implementer:** written to be executed by ChatGPT (or any contributor) one task card at a time. See §1.
 **Scope boundary:** Violet's Revenge is distinct from Veiled Dominion. Shared time-dimensional lore does not authorize shared decks, rules, or code.
 
 ---

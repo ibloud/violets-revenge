@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <title>Violet’s Revenge | Wolf’s Gambit review</title>
+</head>
+<body class="wolf-review">
+  <main>
+    <h1>Violet’s Revenge · The Wolf’s Gambit</h1>
+    <p>Interoperability playtest. The <a href="https://loptr-lab.github.io/pay-it-forward/tour-resilience/london/">archived London side quest</a> supplies the tavern’s chess and darts. This encounter tests how a game and its host exchange messages. Story canon and game rules are outside this review.</p>
+    <p>Saves use test accounts and last until you reload this page. <a href="game.html">Play standalone</a>.</p>
+    <label for="account">Test player</label>
+    <select id="account">
+      <option value="">Guest</option>
+      <option value="a">Alice (test)</option>
+      <option value="b">Bob (test)</option>
+    </select>
+    <label class="wolf-option"><input id="fail-next" type="checkbox"> Simulate the next save failing</label>
+    <p id="host-status" role="status">No test saves in memory.</p>
+    <iframe id="game" title="Wolf’s Gambit playtest"></iframe>
+    <noscript>Enable JavaScript to play the encounter.</noscript>
+
+    <dialog id="consent" aria-labelledby="consent-title" aria-describedby="consent-detail">
+      <h2 id="consent-title">Save this test encounter?</h2>
+      <p id="consent-detail"></p>
+      <form method="dialog">
+        <button type="submit" value="decline" autofocus>Decline</button>
+        <button type="submit" value="approve">Approve test save</button>
+      </form>
+    </dialog>
+  </main>
+  <script type="module" src="./host.mjs"></script>
+</body>
+</html>
