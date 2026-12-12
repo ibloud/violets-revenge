@@ -36,3 +36,42 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
         timeout-minutes: 3
       - run: npm test
+
+  wolfs-gambit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Recover pinned upstream snapshots
+        run: bash tests/wolfs-gambit/upstreams.sh "$RUNNER_TEMP/wolf-upstreams"
+      - name: Verify Game Host Kit provenance and tests
+        run: |
+          src="$RUNNER_TEMP/wolf-upstreams/game-host-kit-main"
+          vendor=review/wolfs-gambit/vendor
+          cmp "$src/host/game-host.js" "$vendor/game-host.js"
+          cmp "$src/game/game-client.js" "$vendor/game-client.js"
+          cmp "$src/LICENSE" "$vendor/LICENSE"
+          npm --prefix "$src" test
+          node --test tests/wolfs-gambit/review.test.mjs
+          node --test demo/test/*.test.js
+      - name: Build the DASL packages from the upstream lockfile
+        working-directory: ${{ runner.temp }}/wolf-upstreams/dasl-tiles-main
+        run: |
+          workspaces=(--workspace tile-lexicon --workspace tile-writer --workspace tile-car-reader --workspace tile-loader --workspace tile-server)
+          npm ci --ignore-scripts --no-audit --no-fund "${workspaces[@]}" --include-workspace-root
+          npm run build "${workspaces[@]}"
+          npm test "${workspaces[@]}"
+      - name: Bundle and reopen the local review CAR
+        run: |
+          node tests/wolfs-gambit/tile.mjs "$RUNNER_TEMP/wolf-upstreams/dasl-tiles-main" "$RUNNER_TEMP/wolfs-gambit.tile"
+          sha256sum "$RUNNER_TEMP/wolfs-gambit.tile"
+      - name: Prepare Chromium
+        working-directory: tests/wolfs-gambit
+        run: |
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Verify browser flow and DASL host communication
+        run: node tests/wolfs-gambit/browser.mjs "$RUNNER_TEMP/wolf-upstreams/dasl-tiles-main" "$RUNNER_TEMP/wolfs-gambit.tile"

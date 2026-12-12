@@ -3,11 +3,7 @@
 ## Repository instructions and contribution entry
 
 Start with [AGENTS.md](AGENTS.md), explicitly read the
-[shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/docs/agent-design-continuity/docs/ECOSYSTEM_INSTRUCTIONS.md), then follow the local sources and existing
-issues/PRs identified there. The shared update is under review in portfolio PR #59;
-a link does not load instructions automatically. Project-specific canon, privacy,
-security, licensing and release gates remain in this repository.
-
+[shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/main/docs/ECOSYSTEM_INSTRUCTIONS.md), then follow local sources and existing issues/PRs. A link does not load instructions automatically. Local canon, privacy, security, licensing and release gates remain authoritative.
 
 ## Loptr Lab mission and participation
 
