@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <title>Wolf’s Gambit playtest</title>
+</head>
+<body class="wolf-review">
+  <main>
+    <h1>Wolf’s Gambit · Test encounter</h1>
+    <p>Choose a tavern activity, then complete the encounter to test the connection.</p>
+    <p id="who" role="status">Guest play</p>
+    <p id="character" role="status"></p>
+    <button id="refresh-character" type="button" hidden>Refresh test character</button>
+    <fieldset>
+      <legend>Activity</legend>
+      <label class="wolf-option"><input type="radio" name="activity" value="chess" checked> Chess</label>
+      <label class="wolf-option"><input type="radio" name="activity" value="darts"> Darts</label>
+    </fieldset>
+    <div class="wolf-actions">
+      <button id="complete" type="button" disabled>Complete test encounter</button>
+      <button id="reset" type="button" disabled>Restart encounter</button>
+      <button id="save" type="button" hidden>Request test save</button>
+    </div>
+    <p id="status" role="status" tabindex="-1">Loading encounter.</p>
+    <noscript>Enable JavaScript to play the encounter.</noscript>
+  </main>
+  <script type="module" src="./game.mjs"></script>
+</body>
+</html>
