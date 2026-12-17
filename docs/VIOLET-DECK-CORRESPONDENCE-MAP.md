@@ -99,3 +99,17 @@ This design critiques patriarchal concentration of authority without making Viol
 - Victoria and Albert Museum, “A history of tarot cards”: https://www.vam.ac.uk/articles/tarot-cards — tarot's card-game history, Smith's role, and the deck's illustrated pip-card design.
 - Wandsworth Libraries and Heritage Service guest post, “Pamela Colman Smith and the Rider Waite Tarot,” Battersea Society: https://www.batterseasociety.org.uk/latest-news/pamela-colman-smith-and-the-rider-waite-tarot — Smith's letter about the commission, her modest one-off fee, and lack of royalties.
 - Library of Congress, “The Very Fascinating Elizabeth J. Magie”: https://blogs.loc.gov/inside_adams/2022/09/elizabeth-j-magie/ — Magie's Landlord's Game, its teaching purpose, and its relationship to Monopoly.
+
+
+## Violet's conflict: uncertainty and repeating the harm
+
+Violet believes people who love her may have made a consequential choice for her before she could understand or answer it. Her attempt to think her way out of the resulting uncertainty creates a dangerous mirror: she may decide what someone else is, what they deserve, or what must happen before she has reached the evidence or heard their account. This is a structural repetition of foreclosing another person's agency, not a claim that the acts, power, or consequences are identical.
+
+The drama must hold both truths: the original decision may have been made in the name of love and still have harmed Violet; Violet's own protective motive does not make a premature judgment harmless. Her forensic expertise can help her test assumptions, but it cannot remove uncertainty from relationships or grant her total knowledge.
+
+**Choice under uncertainty:** do not make “wait for perfect certainty” the only ethical action. Separate immediate, reversible protection from an irreversible verdict. When evidence is incomplete and safety requires action, Violet can choose the least coercive reversible step, preserve evidence, keep a path open for the other person's account, and revisit the decision when she knows more. If she makes an irreversible choice prematurely, the story must let her face its consequences and repair what can be repaired; it should not reward the act as destiny or righteous instinct.
+
+**Musical-emotional direction (project interpretation, no named track supplied):** let Violet's controlled, forensic thinking and conflicting emotional impulses sound at once. A repeating measured pulse can stand for her effort to reason her way out; a counter-motif can carry the feeling she cannot resolve or verify yet. Avoid a victory cadence while the facts are still unknown. Resolve the musical tension when she makes a conscious choice, not when the score declares that she was right all along.
+
+**How the map supports the arc:** ♦ Diamonds tests what is known versus inferred; ♥ Hearts asks whether care includes consent and a return path; ♠ Spades examines escalation and the cost of acting as judge; ♣ Clubs distinguishes protection from confinement. The Ace threshold asks what Violet can choose now without pretending she chose the conditions that brought her here.
+
