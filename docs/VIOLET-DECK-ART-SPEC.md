@@ -30,7 +30,7 @@ The deck also carries an ethical commitment learned from the history of Elizabet
 
 **Palette:** Spades—violet, rust red, black; Hearts—warm ivory, pale gold, muted rose; Diamonds—luminol cyan, steel, graphite; Clubs—iron black, bruise blue, bone. Use color as a secondary cue so suit and value remain distinguishable without color.
 
-**Suit emblems:** Spades, a broken hockey-stick blade; Hearts, an interrupted pulse line; Diamonds, a numbered evidence tag; Clubs, a freezer-door latch. These are original project emblems, not tarot suit illustrations.
+**Suit emblems:** Spades, a broken field-hockey stick head; Hearts, an interrupted pulse line; Diamonds, a numbered evidence tag; Clubs, a freezer-door latch. These are original project emblems, not tarot suit illustrations.
 
 ## Complete illustration brief — 52 cards
 
@@ -40,18 +40,18 @@ Conquest depicts threat, force, and the cost of escalation. Violet is not framed
 
 | Card | Illustration |
 |---|---|
-| 2 — Skirmish Strike | A single hockey-stick blade lies across a chalk boundary; one fresh scrape marks the tile. The small action has a visible cost. |
+| 2 — Skirmish Strike | A single field-hockey stick head lies across a chalk boundary; one fresh scrape marks the tile. The small action has a visible cost. |
 | 3 — Raiding Party | Three gloved hands reach for the same evidence tray from three directions; a dropped clue lies between them. |
 | 4 — Flanking Thrust | A corridor seen from above, with two routes converging on a locked threshold; one route is exposed by a strip of violet light. |
 | 5 — War March | A line of boot prints advances, then stops at a clearly marked evidence boundary. Forward motion meets a limit. |
 | 6 — Iron Assault | A heavy steel door bows inward but remains shut; the frame records the force without showing a body being struck. |
 | 7 — Siege Blade | A narrow beam of violet light cuts through smoke and reveals a second exit behind the apparent target. |
-| 8 — Vanguard Charge | A crooked hockey stick and a second tool cross in the foreground; beyond them, a cracked wall opens onto an unoccupied passage. |
+| 8 — Vanguard Charge | A field hockey stick and a second tool cross in the foreground; beyond them, a cracked wall opens onto an unoccupied passage. |
 | 9 — Blood Oath | A red thread connects a damaged oath card to a sealed evidence bag; the seal remains intact and legible. |
 | 10 — Conqueror's Edge | The victor's empty glove rests beside a recovered evidence file; a second hand reaches to return the file to its rightful case. |
 | J — The Lieutenant | A junior coroner pauses a gurney at a doorway and checks the scene log before proceeding; no masked subordinate or faceless pawn. |
 | Q — The Strategist | Violet, in her forensic-examiner life, maps witness accounts and physical evidence on a transparent board; several hypotheses remain open. |
-| K — The Warlord | Violet in transformed form stands between danger and an open route out; her hockey stick is lowered, not raised for a victory pose. |
+| K — The Warlord | Violet in transformed form stands between danger and an open route out; her field hockey stick is lowered, not raised for a victory pose. |
 | A — The Wild Fate | A potted purple plant grows through a split tile beside a grave-dirt trace. A maze and labyrinth meet in a yin-yang balance: imposed dead ends on one half, a chosen continuous path on the other. Violet's hand selects the exit. No tombstone declares her dead. |
 
 ### ♥ Hearts — Restoration / support
