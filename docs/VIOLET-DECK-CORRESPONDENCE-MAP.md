@@ -59,6 +59,12 @@ The Aces retain the game's existing rule options. “Threshold” is their inter
 
 **Example:** A Wild Fate Ace combines threshold with its suit. The Spades Ace asks what force or imposed route is present and what response is still Violet's to choose. It does not say her fate is fixed.
 
+## Hekate at the Wild Fate threshold (companion proposal)
+
+The optional Hekate reading belongs beside the Aces in the guidebook, not on a new card or in the rules. A sign and house can shape a symbolic Home signal without determining the card draw, Violet's biography, her choices, or anyone else's future. The proposed Rojo Ledger page is a fictional object that invites source checking and translation; it is not evidence of a lost historical deck.
+
+See [Repairing Babel: guidebook and research dossier](REPAIRING-BABEL-RESEARCH.md) for Cardology and tarot provenance, the separate Papal States historical record, and the bounded bilingual test.
+
 ## The maze and labyrinth
 
 Use the requested yin-yang split as a recurring map image, especially in the Ace illustrations and a guidebook spread:
