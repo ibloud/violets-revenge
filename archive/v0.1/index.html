@@ -176,7 +176,7 @@ font-family:'Courier New',monospace;font-size:15px;cursor:pointer;margin-top:10p
 .event-info{
   width:100%;max-width:800px;margin:0 0 24px;padding:18px 22px;
   border:1px solid var(--violet);border-radius:6px;background:#120b18;
-  font-size:14px;line-height:1.7;
+  font-size:1.25rem;line-height:1.7;
 }
 .event-info h2{font-family:Georgia,serif;color:var(--violet-bright);font-size:22px;margin-bottom:8px}
 .event-info p + p{margin-top:10px}
@@ -198,15 +198,15 @@ canvas{width:100%;height:auto}
 }
 .info-panels > .ticket{
   flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:18px;
-  font-size:14px;line-height:1.7;
+  font-size:1.25rem;line-height:1.7;
 }
 .info-panels .stub-controls{flex:0 1 auto;min-width:0;width:100%;line-height:1.9}
 .info-panels .stub-controls{list-style:none;padding:0;margin:0;display:grid;gap:16px}
 .info-panels .stub-controls li{margin:0}
-.info-panels .kbs{font-size:12px}
+.info-panels .kbs{font-size:.85em}
 .info-panels .roomy-instructions{
   width:100%;padding-top:16px;border-top:1px dashed #5c4d6d;
-  color:var(--ink);font-size:14px;line-height:1.7;letter-spacing:normal;
+  color:var(--ink);font-size:1.25rem;line-height:1.7;letter-spacing:normal;
 }
 .info-panels .roomy-instructions p + p{margin-top:12px}
 .event-info .event-link + p{margin-top:16px}
@@ -325,7 +325,7 @@ body::before{
 .encore-link:hover{color:#b6ffe8}
 .event-link{border:1px solid #ffafd5;border-radius:999px;color:#ffd0e6;text-decoration:none;font-weight:800}
 .event-link:hover{background:#ffafd51c}
-.event-info h2{font-family:"Trebuchet MS",system-ui,sans-serif;font-size:clamp(1.25rem,2.5vw,1.55rem);color:#f2b9ff;font-weight:900}
+.event-info h2{font-family:"Trebuchet MS",system-ui,sans-serif;font-size:clamp(2rem,calc(1.5rem + 2vw),3rem);line-height:1.25;color:#f2b9ff;font-weight:900}
 .info-panels > .ticket,.info-panels > .event-info{border-radius:18px}
 .info-panels .roomy-instructions{border-top:1px solid #65427a;color:#f0e4f6}
 .seats{opacity:.8}
@@ -350,8 +350,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #a9ffe6;outline-offset:4p
 }
 
 /* Companion adventure links share one row with a clear gap. */
-.adventure-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0 16px;align-items:stretch}
-.adventure-links .event-link{width:100%;min-width:0;margin:0;padding:10px 12px;font-size:clamp(.75rem,1.4vw,.875rem);line-height:1.4;text-align:center;overflow-wrap:anywhere}
+.adventure-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:16px;margin:14px 0 16px;align-items:stretch}
+.adventure-links .event-link{width:100%;min-width:0;margin:0;padding:10px 12px;font-size:1rem;min-height:48px;line-height:1.5;text-align:center;overflow-wrap:anywhere}
 
 </style>
 
