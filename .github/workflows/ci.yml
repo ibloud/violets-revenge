@@ -36,6 +36,7 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
         timeout-minutes: 3
       - run: npm test
+      - run: node --test ../tests/root-redirect.test.mjs
 
   wolfs-gambit:
     runs-on: ubuntu-latest
