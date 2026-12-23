@@ -135,7 +135,7 @@ font-family:'Courier New',monospace;font-size:15px;cursor:pointer;margin-top:10p
   flex-wrap:wrap;
   font-size:11px;letter-spacing:1px;color:#8a7aa3;
 }
-.ticket .stub-label{color:var(--gold);font-weight:bold;letter-spacing:2px;white-space:nowrap}
+.ticket .stub-label{color:var(--gold);font-weight:bold;letter-spacing:2px;white-space:normal;overflow-wrap:anywhere}
 .ticket .stub-controls{flex:1;min-width:220px;text-align:left;line-height:1.9}
 .ticket .stub-controls b{color:var(--ink)}
 .kbs{
@@ -176,7 +176,7 @@ font-family:'Courier New',monospace;font-size:15px;cursor:pointer;margin-top:10p
 .event-info{
   width:100%;max-width:800px;margin:0 0 24px;padding:18px 22px;
   border:1px solid var(--violet);border-radius:6px;background:#120b18;
-  font-size:14px;line-height:1.7;
+  font-size:1.25rem;line-height:1.7;
 }
 .event-info h2{font-family:Georgia,serif;color:var(--violet-bright);font-size:22px;margin-bottom:8px}
 .event-info p + p{margin-top:10px}
@@ -198,15 +198,15 @@ canvas{width:100%;height:auto}
 }
 .info-panels > .ticket{
   flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:18px;
-  font-size:14px;line-height:1.7;
+  font-size:1.25rem;line-height:1.7;
 }
 .info-panels .stub-controls{flex:0 1 auto;min-width:0;width:100%;line-height:1.9}
 .info-panels .stub-controls{list-style:none;padding:0;margin:0;display:grid;gap:16px}
 .info-panels .stub-controls li{margin:0}
-.info-panels .kbs{font-size:12px}
+.info-panels .kbs{font-size:.85em}
 .info-panels .roomy-instructions{
   width:100%;padding-top:16px;border-top:1px dashed #5c4d6d;
-  color:var(--ink);font-size:14px;line-height:1.7;letter-spacing:normal;
+  color:var(--ink);font-size:1.25rem;line-height:1.7;letter-spacing:normal;
 }
 .info-panels .roomy-instructions p + p{margin-top:12px}
 .event-info .event-link + p{margin-top:16px}
@@ -310,22 +310,22 @@ body::before{
 #wrap{border:2px solid #bb7be8;border-radius:12px;overflow:hidden;box-shadow:0 0 32px #bc70ff2c,0 0 0 5px #1a1025}
 #overlay{background:rgba(19,10,31,.91);backdrop-filter:blur(8px)}
 #overlay h2{font-family:"Trebuchet MS",system-ui,sans-serif;font-style:normal;font-weight:900;color:#f2b9ff;text-shadow:0 0 20px #d275ff88}
-#overlay p{font-size:15px;line-height:1.65}
+#overlay p{font-size:1rem;line-height:1.65}
 #overlay button{font-family:inherit;font-weight:850;letter-spacing:.09em;color:#fff1ff;background:linear-gradient(135deg,#8c42b8,#5d318f);border:1px solid #f2b9ff;border-radius:999px;box-shadow:0 0 20px #b65bff38;transition:transform .18s ease,box-shadow .18s ease}
 #overlay button:hover{background:linear-gradient(135deg,#c06ce5,#7948bc);box-shadow:0 0 26px #d68aff77;transform:translateY(-1px)}
 .warn{color:#ff83b8}.good{color:#a6f6d7}.pur{color:#e2a5ff}
 .ticket,.event-info{background:linear-gradient(145deg,#21132f,#160e21);border:1px solid #664080;border-radius:18px;box-shadow:0 10px 28px #0002}
-.ticket{color:#e0cde9;font-size:13px;letter-spacing:normal}
+.ticket{color:#e0cde9;font-size:1rem;letter-spacing:normal}
 .ticket .stub-label{color:#ffafd5;letter-spacing:.08em}
 .kbs{background:#30203f;border:1px solid #a76fc7;border-radius:7px;color:#ffd2e6;box-shadow:none;font:inherit;font-size:.85em;padding:2px 7px}
-.overlay-controls{border:1px solid #65427a;border-radius:14px;color:#e0cde9;letter-spacing:normal;font-size:12px}
+.overlay-controls{border:1px solid #65427a;border-radius:14px;color:#e0cde9;letter-spacing:normal;font-size:1rem}
 .encore{border:1px solid #f3acd5;border-radius:16px;background:#ffafd50c}
 .encore .encore-text b{color:#ffafd5;letter-spacing:.04em}
 .encore-link{color:#e7b6ff}
 .encore-link:hover{color:#b6ffe8}
 .event-link{border:1px solid #ffafd5;border-radius:999px;color:#ffd0e6;text-decoration:none;font-weight:800}
 .event-link:hover{background:#ffafd51c}
-.event-info h2{font-family:"Trebuchet MS",system-ui,sans-serif;font-size:clamp(1.25rem,2.5vw,1.55rem);color:#f2b9ff;font-weight:900}
+.event-info h2{font-family:"Trebuchet MS",system-ui,sans-serif;font-size:clamp(2rem,calc(1.5rem + 2vw),3rem);line-height:1.25;color:#f2b9ff;font-weight:900}
 .info-panels > .ticket,.info-panels > .event-info{border-radius:18px}
 .info-panels .roomy-instructions{border-top:1px solid #65427a;color:#f0e4f6}
 .seats{opacity:.8}
@@ -334,7 +334,7 @@ body::before{
 .poster-overlay h3{font-family:"Trebuchet MS",system-ui,sans-serif;letter-spacing:.04em;color:#ffd2e6}
 .poster-overlay p{letter-spacing:.06em}
 .trail-links li{border:1px solid #65427a;border-radius:12px;background:#10091b88}
-.trail-links a{color:#f0b8ff;font-size:15px;letter-spacing:normal}
+.trail-links a{color:#f0b8ff;font-size:1rem;letter-spacing:normal}
 #joyBase{background:#c77dff18;border-color:#e0a6ff77;box-shadow:inset 0 0 20px #0004,0 0 18px #bc70ff1c}
 #joyKnob{background:radial-gradient(circle at 35% 30%,#ffd1ee,#c77dff 70%);box-shadow:0 0 18px #d58cff99}
 #joyLabel{font-family:inherit;letter-spacing:.08em;color:#e0b9f2}
@@ -343,15 +343,15 @@ a:focus-visible,button:focus-visible{outline:3px solid #a9ffe6;outline-offset:4p
   body{padding:18px 10px 60px}
   .marquee{padding:12px 20px}
   .marquee h1{font-size:clamp(19px,5vw,24px);letter-spacing:0}
-  .marquee p{font-size:10px;letter-spacing:.12em}
+  .marquee p{font-size:1rem;letter-spacing:.12em}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
 }
 
 /* Companion adventure links share one row with a clear gap. */
-.adventure-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0 16px;align-items:stretch}
-.adventure-links .event-link{width:100%;min-width:0;margin:0;padding:10px 12px;font-size:clamp(.75rem,1.4vw,.875rem);line-height:1.4;text-align:center;overflow-wrap:anywhere}
+.adventure-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:16px;margin:14px 0 16px;align-items:stretch}
+.adventure-links .event-link{width:100%;min-width:0;margin:0;padding:10px 12px;font-size:1rem;min-height:48px;line-height:1.5;text-align:center;overflow-wrap:anywhere}
 
 </style>
 
