@@ -36,3 +36,97 @@
   font-size: 1.25rem; /* Larger, readable body text */
   line-height: 1.6;
 }
+
+/* Violet’s Revenge review encounter */
+.wolf-review {
+  color-scheme: dark;
+  margin: 0;
+  background: #19151f;
+  color: #faf5fc;
+  font: 1.125rem/1.55 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.wolf-review main {
+  max-width: 52rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 2rem);
+}
+
+.wolf-review h1,
+.wolf-review h2 {
+  line-height: 1.2;
+}
+
+.wolf-review a {
+  color: #e6c2ff;
+}
+
+.wolf-review button,
+.wolf-review select {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0.4em 0.65em;
+  border: 1px solid #c5a9da;
+  border-radius: 0.35em;
+  background: #3b254d;
+  color: inherit;
+  font: inherit;
+}
+
+.wolf-review button:disabled {
+  opacity: 0.65;
+}
+
+.wolf-review :focus-visible {
+  outline: 3px solid #f8d28a;
+  outline-offset: 3px;
+}
+
+.wolf-review fieldset {
+  min-inline-size: 0;
+  margin-block: 1rem;
+  border: 1px solid #a994b7;
+  border-radius: 0.35em;
+}
+
+.wolf-review .wolf-option {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  min-height: 44px;
+  width: fit-content;
+}
+
+.wolf-review input {
+  accent-color: #dfbaee;
+}
+
+.wolf-review .wolf-actions,
+.wolf-review dialog form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.wolf-review iframe {
+  box-sizing: border-box;
+  width: 100%;
+  height: max(36rem, 65vh);
+  border: 1px solid #a994b7;
+  border-radius: 0.35em;
+}
+
+.wolf-review dialog {
+  box-sizing: border-box;
+  max-width: min(33rem, calc(100% - 2rem));
+  border: 2px solid #c5a9da;
+  border-radius: 0.5em;
+  padding: 1.25rem;
+  background: #241b30;
+  color: inherit;
+}
+
+.wolf-review dialog::backdrop {
+  background: rgb(0 0 0 / 75%);
+}
