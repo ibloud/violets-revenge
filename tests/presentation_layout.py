@@ -74,8 +74,8 @@ def main():
                     if width == 820 and scale == 100:
                         source = Path("pitch/presentation.js").read_bytes()
                         git_blob = str(len(source)).encode()
-                        version = hashlib.sha1(b"blob " + git_blob + b"\\0" + source).hexdigest()[:12]
-                        script = page.locator(\'script[src^="./presentation.js"]\').get_attribute("src")
+                        version = hashlib.sha1(b"blob " + git_blob + b"\0" + source).hexdigest()[:12]
+                        script = page.locator('script[src^="./presentation.js"]').get_attribute("src")
                         assert script == "./presentation.js?v=" + version, "script URL must change when calculator code changes"
                         def assert_money(**expected):
                             actual = {key: page.locator("#" + key).inner_text() for key in expected}
