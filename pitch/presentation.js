@@ -5,5 +5,54 @@ function focusables(){return [...modal.querySelectorAll('button,input,a,[tabinde
 function closeSettings(){modal.hidden=true;document.body.classList.remove('large-text','reduced-motion');if(largeText.checked)document.body.classList.add('large-text');if(reduceMotion.checked)document.body.classList.add('reduced-motion');lastFocus?.focus()}
 function openSettings(){lastFocus=document.activeElement;modal.hidden=false;closeButton.focus()}
 openButton.addEventListener('click',openSettings);closeButton.addEventListener('click',closeSettings);modal.addEventListener('click',(event)=>{if(event.target===modal)closeSettings()});modal.addEventListener('keydown',(event)=>{if(event.key==='Escape'){event.preventDefault();closeSettings();return}if(event.key!=='Tab')return;const all=focusables();const first=all[0];const last=all[all.length-1];if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus()}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus()}});[largeText,reduceMotion].forEach((input)=>input.addEventListener('change',()=>{document.body.classList.toggle('large-text',largeText.checked);document.body.classList.toggle('reduced-motion',reduceMotion.checked)}));
-const money={gross:document.querySelector('#grossInput'),cost:document.querySelector('#costInput'),distribution:document.querySelector('#distInput'),collection:document.querySelector('#collectInput')};const output={distribution:document.querySelector('#distRateOut'),collection:document.querySelector('#collectRateOut'),gross:document.querySelector('#grossOut'),deductions:document.querySelector('#deductionsOut'),net:document.querySelector('#netOut'),recoup:document.querySelector('#recoupOut'),pool:document.querySelector('#poolOut')};const format=(value)=>new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP',maximumFractionDigits:0}).format(value);function updateWaterfall(){const gross=Math.max(0,Number(money.gross.value)||0);const costs=Math.max(0,Number(money.cost.value)||0);const distribution=Math.min(30,Math.max(0,Number(money.distribution.value)||0));const collection=Math.min(20,Math.max(0,Number(money.collection.value)||0));const deductions=Math.min(gross,gross*((distribution+collection)/100));const net=Math.max(0,gross-deductions);const recoup=Math.min(net,costs);const pool=Math.max(0,net-recoup);output.distribution.textContent=`${distribution}%`;output.collection.textContent=`${collection}%`;output.gross.textContent=format(gross);output.deductions.textContent=`−${format(deductions)}`;output.net.textContent=format(net);output.recoup.textContent=format(recoup);output.pool.textContent=format(pool)}Object.values(money).forEach((input)=>input.addEventListener('input',updateWaterfall));updateWaterfall();
-
+// USD waterfall: monetary amounts are integer cents, limits match the form.
+const money = {
+  gross: document.querySelector('#grossInput'),
+  cost: document.querySelector('#costInput'),
+  discovery: document.querySelector('#discoveryInput'),
+  distribution: document.querySelector('#distInput'),
+  collection: document.querySelector('#collectInput')
+};
+const output = {
+  distribution: document.querySelector('#distRateOut'),
+  collection: document.querySelector('#collectRateOut'),
+  gross: document.querySelector('#grossOut'),
+  deductions: document.querySelector('#deductionsOut'),
+  net: document.querySelector('#netOut'),
+  costs: document.querySelector('#costsOut'),
+  recoup: document.querySelector('#recoupOut'),
+  shortfall: document.querySelector('#shortfallOut'),
+  breakEven: document.querySelector('#breakEvenOut'),
+  pool: document.querySelector('#poolOut')
+};
+const usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const format = cents => usd.format(cents / 100);
+const bounded = (value, max) => Number.isFinite(value) ? Math.min(max, Math.max(0, value)) : 0;
+const cents = input => Math.round(bounded(input.valueAsNumber, 1000000000) * 100);
+const percent = (input, max) => Math.round(bounded(input.valueAsNumber, max));
+function updateWaterfall() {
+  const gross = cents(money.gross);
+  const costs = cents(money.cost) + cents(money.discovery);
+  const distribution = percent(money.distribution, 30);
+  const collection = percent(money.collection, 20);
+  const combined = distribution + collection;
+  const deductions = Math.round(gross * combined / 100);
+  const net = gross - deductions;
+  const recoup = Math.min(net, costs);
+  const shortfall = costs - recoup;
+  const pool = net - recoup;
+  // Round upward to a whole USD: costs in cents divided by retained percent.
+  const breakEven = Math.ceil(costs / (100 - combined)) * 100;
+  output.distribution.textContent = distribution + '%';
+  output.collection.textContent = collection + '%';
+  output.gross.textContent = format(gross);
+  output.deductions.textContent = deductions ? '−' + format(deductions) : format(0);
+  output.net.textContent = format(net);
+  output.costs.textContent = format(costs);
+  output.recoup.textContent = format(recoup);
+  output.shortfall.textContent = format(shortfall);
+  output.breakEven.textContent = format(breakEven);
+  output.pool.textContent = format(pool);
+}
+Object.values(money).forEach(input => input.addEventListener('input', updateWaterfall));
+updateWaterfall();

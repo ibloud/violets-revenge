@@ -69,6 +69,35 @@ def main():
                         assert contrast["ratio"] >= 7, "paper link must strongly contrast against ivory"
                         assert contrast["underline"], "link must be identifiable without color"
                         assert contrast["href"] == "../story/right-to-live.html"
+                    if width == 820 and scale == 100:
+                        def assert_money(**expected):
+                            actual = {key: page.locator("#" + key).inner_text() for key in expected}
+                            print("USD waterfall", actual, flush=True)
+                            assert actual == expected
+                        assert_money(grossOut="$60,000.00", deductionsOut="−$9,000.00",
+                                     netOut="$51,000.00", costsOut="$48,625.00", recoupOut="$48,625.00",
+                                     shortfallOut="$0.00", breakEvenOut="$57,206.00", poolOut="$2,375.00")
+                        page.locator("#grossInput").fill("0")
+                        assert_money(deductionsOut="$0.00", recoupOut="$0.00",
+                                     shortfallOut="$48,625.00", poolOut="$0.00")
+                        page.locator("#grossInput").fill("1000")
+                        assert_money(netOut="$850.00", recoupOut="$850.00",
+                                     shortfallOut="$47,775.00", poolOut="$0.00")
+                        page.locator("#grossInput").fill("57205")
+                        assert_money(netOut="$48,624.25", shortfallOut="$0.75", poolOut="$0.00")
+                        page.locator("#grossInput").fill("57206")
+                        assert_money(netOut="$48,625.10", shortfallOut="$0.00", poolOut="$0.10")
+                        page.locator("#grossInput").fill("60000")
+                        page.locator("#discoveryInput").fill("0")
+                        assert_money(costsOut="$43,125.00", breakEvenOut="$50,736.00", poolOut="$7,875.00")
+                        page.locator("#discoveryInput").fill("5500")
+                        page.locator("#distInput").press("Home")
+                        page.locator("#collectInput").press("Home")
+                        assert_money(deductionsOut="$0.00", breakEvenOut="$48,625.00", poolOut="$11,375.00")
+                        page.locator("#distInput").press("End")
+                        page.locator("#collectInput").press("End")
+                        assert_money(deductionsOut="−$30,000.00", netOut="$30,000.00",
+                                     breakEvenOut="$97,250.00", shortfallOut="$18,625.00", poolOut="$0.00")
                     page.close()
             browser.close()
     finally:
