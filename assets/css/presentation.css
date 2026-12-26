@@ -50,3 +50,55 @@ body.large-text #grad-student-gameplay{--reading-body-size:1.5rem}
 .violet-reflection .site-header .wordmark,.violet-reflection .site-footer .wordmark{white-space:normal;overflow-wrap:anywhere}
 .violet-reflection .reflection-related li{margin-block:.5em}
 @media(max-width:48rem){.violet-reflection .reflection-hero{grid-template-columns:minmax(0,1fr)}.violet-reflection .reflection-hero figure{max-width:24rem}.violet-reflection .reflection-shell{padding-inline:clamp(.75rem,4vw,1.5rem)}}
+
+
+/* Pitch: one stylesheet, two explicit hero cells (the stamp is decoration).
+   Keep the established violet/ivory/brass dossier identity and original artwork. */
+.violet-pitch{font-size:1.25rem;line-height:1.7}
+.violet-pitch.large-text{font-size:1.5rem}
+.violet-pitch .violet-title{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;letter-spacing:.01em;color:var(--paper);text-shadow:0 0 18px #8a6ca855}
+.violet-pitch .dossier-hero{grid-template-areas:"copy artwork";grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(1rem,5vw,4rem);min-height:0;padding:clamp(5rem,8vw,7rem) clamp(1rem,4vw,3rem) clamp(2rem,5vw,4rem);overflow:visible}
+.violet-pitch .dossier-hero::before{inset:12% 55% 10% 0;transform:none}
+.violet-pitch .dossier-hero::after{right:6%;top:16%;width:22%}
+.violet-pitch .evidence-stamp{position:absolute;inset-block-start:1.25rem;inset-inline-start:clamp(1rem,4vw,3rem);z-index:2;font:700 .85rem/1.5 monospace;color:var(--brass);pointer-events:none}
+.violet-pitch .hero-copy{grid-area:copy;min-width:0;max-width:100%;overflow-wrap:normal}
+.violet-pitch .hero-copy h1{font-size:clamp(2rem,5.5vw,5.5rem);line-height:1.05;overflow-wrap:normal;word-break:normal;margin-block:0 1.5rem}
+.violet-pitch .hero-mark{grid-area:artwork;min-width:0;width:min(100%,27rem);max-width:100%;justify-self:center;align-self:center;margin:0;padding:1rem;transform:none}
+.violet-pitch .hero-mark::before{inset:5% 0 0;transform:none}
+.violet-pitch .hero-mark img{width:100%;max-width:22rem;height:auto;aspect-ratio:auto;object-fit:contain}
+.violet-pitch .hero-caption,.violet-pitch .evidence-line{white-space:normal;overflow-wrap:anywhere;text-align:center}
+.violet-pitch .hero-note{font-size:1em;line-height:1.7}
+.violet-pitch .site-header{flex-wrap:wrap;gap:1rem}
+.violet-pitch .site-header nav,.violet-pitch .site-footer nav{min-width:0;flex-wrap:wrap;gap:.25rem 1rem}
+.violet-pitch .site-header nav a,.violet-pitch .site-footer nav a{display:inline-flex;align-items:center;min-height:3rem;font-size:1rem;line-height:1.35}
+.violet-pitch .header-actions{flex-wrap:wrap;min-width:0}
+.violet-pitch .quiet-button,.violet-pitch .outline-button,.violet-pitch .solid-button,.violet-pitch .menu-toggle,.violet-pitch .card-link,.violet-pitch .text-link{min-height:3rem;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.violet-pitch .section-heading h2,.violet-pitch .split-block h2,.violet-pitch .build-section h2{font-size:clamp(2rem,calc(1.5rem + 2vw),3rem);line-height:1.2}
+.violet-pitch .section-heading,.violet-pitch .section-heading>div,.violet-pitch .story-panel,.violet-pitch .money-copy,.violet-pitch .calculator,.violet-pitch .brief-list,.violet-pitch .site-footer>div{min-width:0;overflow-wrap:anywhere}
+.violet-pitch .split-block .section-heading{display:block;padding-right:0}
+.violet-pitch .section-intro,.violet-pitch .source-note,.violet-pitch .lineage-list span,.violet-pitch .lineage-list b,.violet-pitch .status-strip strong,.violet-pitch .money-order small,.violet-pitch .brief-list small,.violet-pitch .city-hero-art figcaption,.violet-pitch .wardrobe-study figcaption{font-size:1em;line-height:1.7}
+.violet-pitch .source-note{color:var(--muted)}
+.violet-pitch .city-hero-art figcaption,.violet-pitch .wardrobe-study figcaption{font-family:inherit}
+.violet-pitch .status-strip,.violet-pitch .section-block,.violet-pitch .site-footer{overflow-wrap:anywhere}
+.violet-pitch .destination-card h3,.violet-pitch .money-copy h3{font-size:1.5em;line-height:1.25}
+.violet-pitch .site-footer{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,1fr)}
+.violet-pitch .site-footer p{font-size:1rem;line-height:1.6}
+.violet-pitch .modal-card{max-height:calc(100vh - 2rem);overflow-y:auto;overflow-wrap:anywhere}
+.violet-pitch .modal-close{min-width:3rem;min-height:3rem}
+.violet-pitch :focus-visible{outline:3px solid var(--violet);outline-offset:4px}
+@media(max-width:48rem){
+ .violet-pitch .dossier-hero{grid-template-areas:"copy" "artwork";grid-template-columns:minmax(0,1fr);gap:1.5rem}
+ .violet-pitch .hero-mark{order:0;width:min(100%,21rem)}
+ .violet-pitch .hero-mark img{max-width:17rem}
+ .violet-pitch .hero-copy h1{font-size:clamp(2rem,8vw,3.5rem)}
+ .violet-pitch .split-block{background:var(--paper)}
+ .violet-pitch .story-panel{padding:1rem}
+ .violet-pitch .site-footer{grid-template-columns:minmax(0,1fr)}
+ .violet-pitch .footer-note{text-align:left}
+ .violet-pitch .money-order>div,.violet-pitch .brief-list>div{grid-template-columns:auto minmax(0,1fr)}
+ .violet-pitch .money-order small,.violet-pitch .brief-list small{grid-column:2}
+ .violet-pitch .calculation div{display:grid;grid-template-columns:minmax(0,1fr)}
+ .violet-pitch .calculator{padding:1rem}
+ .violet-pitch .calculator-head,.violet-pitch .card-top{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){.violet-symbol,.violet-symbol *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
