@@ -104,3 +104,9 @@ body.large-text #grad-student-gameplay{--reading-body-size:1.5rem}
  .violet-pitch .calculator-head,.violet-pitch .card-top{flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:reduce){.violet-symbol,.violet-symbol *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Paper surfaces: use a distinct dark link rather than the dark-theme ink token. */
+.violet-pitch #story .section-heading{background:var(--paper);color:var(--paper-ink)}
+.violet-pitch #story .section-heading .text-link{color:#362456;text-decoration:underline;text-decoration-thickness:.08em;text-underline-offset:.18em;border-bottom:0}
+.violet-pitch #story .section-heading .text-link:hover,.violet-pitch #story .section-heading .text-link:focus-visible{color:#24162c}
+.violet-pitch #story .section-heading .text-link:focus-visible,.violet-pitch .visual-development :focus-visible{outline:3px solid #362456;outline-offset:4px}
