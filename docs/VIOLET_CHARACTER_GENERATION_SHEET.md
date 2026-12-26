@@ -1,6 +1,17 @@
 # Violet — character-generation sheet: field hockey stick and movement
-**Status:** Owner-directed prop and influence requirements; unapproved final art, choreography, rig and scene. **Updated:** 16 November 2026.  
+**Status:** Owner-directed prop and influence requirements; unapproved final art, choreography, rig and scene. **Updated:** 26 December 2026 (historical scene reference added; existing movement specification preserved).  
 **Character authority:** [CHARACTER-BIBLE.md](CHARACTER-BIBLE.md) · **Story authority:** [STORY-BIBLE.md](STORY-BIBLE.md) · **Scene treatment:** [VIOLET_STICK_SCENE_TREATMENT.md](VIOLET_STICK_SCENE_TREATMENT.md)
+
+## Visual reference register
+
+| Later forensic examiner — approved manga concept | Earlier Lady Violet — environmental scene study |
+| --- | --- |
+| ![Violet, a Black woman with tightly curled dark hair and Victorian clothing, examines a file at her desk.](../story/story-art/forensics-violet.webp) | ![A rear-view figure at brass airship controls, with a man in the doorway and a burning sky castle through the windows.](https://loptrlab.com/assets/50-ways/nebuchadnezzar-bridge.webp) |
+| Existing [Forensics Trail](https://violet.daddyslittlemortis.com/story/) manga concept. This approved image remains unchanged and is the existing forensic likeness reference. It is not a full-body or rig sheet; see required panels below. | Existing [50 Ways opening](https://loptrlab.com/50-ways.html) illustration, original AI-assisted environmental development under Dominique's direction. This is a bridge composition and era study, not a new character portrait, likeness approval, or costume turnaround. |
+
+**Origin and performance:** Dominique confirms the original Lady Violet story arose from a Neo-Victorian *Airship Pirates* creative reference; the third-party setting and rules are not adopted. On the Nebuchadnezzar, Violet acts before Sébastien arrives; his immediate aim is flight and hers is freedom from the role assigned to her. Stage her already at the controls and preserve the difference between escape and agency. The historical and forensic eras retain their own approved references and identities; never derive a new face, ethnicity, hair, or final costume from the bridge silhouette. [Historical lineage and status](LADY_VIOLET_LINEAGE.md#owner-confirmed-visual-and-narrative-origin--26-december-2026).
+
+No new visual assets, commercial rights, 3D model, final rig or changes to the approved forensic portrait follow from this reference update. The bridge image is a separate source, not permission to reuse third-party game material.
 
 ## Non-negotiable visual identity
 - Violet remains the methodical, grief-driven forensics examiner / supernatural executioner established in the character bible. Preserve established violet, red, morgue-steel palette and existing approved likeness; do not invent new facial, ethnic, bodily, costume, age, or ancestry traits.
