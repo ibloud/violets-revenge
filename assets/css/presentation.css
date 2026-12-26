@@ -29,3 +29,24 @@ body.large-text #grad-student-gameplay{--reading-body-size:1.5rem}
 .micro-task pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--obsidian);padding:16px;font:1rem/1.7 monospace}.micro-task :focus-visible{outline:3px solid var(--violet);outline-offset:4px}.micro-task [hidden]{display:none!important}
 .micro-task dt{font-weight:700;margin-top:12px}.micro-task dd{margin:4px 0 16px}
 @media(max-width:40rem){#grad-student-gameplay .story-panel{padding-left:0;border-left:0}.micro-task,.micro-task fieldset{padding:clamp(.5rem,3vw,1rem)}.micro-task legend{max-width:100%;overflow-wrap:anywhere}.micro-task select{min-width:0}}
+
+
+/* Story reflection — original content, existing Violet visual tokens. */
+.violet-reflection{font-size:1.25rem;line-height:1.7;overflow-wrap:anywhere}
+.violet-reflection .reflection-shell{max-width:76rem;margin-inline:auto;padding:clamp(1rem,4vw,3rem)}
+.violet-reflection .reflection-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.65fr);align-items:center;gap:clamp(1rem,4vw,3rem);margin-block:1rem 2rem}
+.violet-reflection .reflection-hero>div,.violet-reflection .reflection-hero>figure{min-width:0}
+.violet-reflection .reflection-hero h1{font-size:clamp(2rem,calc(1.5rem + 2vw),3rem);line-height:1.15;color:var(--paper);margin:0 0 1rem}
+.violet-reflection .reflection-deck{font-family:Georgia,serif;font-size:1.35em;line-height:1.4;color:var(--violet-ink)}
+.violet-reflection .reflection-hero figure{margin:0;border:1px solid var(--line);background:var(--panel);padding:.75rem}
+.violet-reflection .reflection-hero img{display:block;height:auto;width:100%;max-width:100%}
+.violet-reflection .reflection-hero figcaption{font-size:1em;color:var(--muted)}
+.violet-reflection article>section,.violet-reflection article>.advisory,.violet-reflection .reflection-related{max-width:72ch;margin:2rem auto;padding:0 0 1.5rem;border-bottom:1px solid var(--line)}
+.violet-reflection article>.advisory{padding:1rem;border-bottom:0}
+.violet-reflection h2{font-size:clamp(1.5rem,calc(1.2rem + 1vw),2rem);line-height:1.3;color:var(--violet-ink);margin:0 0 1rem}
+.violet-reflection main a{color:var(--violet-ink);text-underline-offset:.18em}
+.violet-reflection :focus-visible{outline:3px solid var(--violet);outline-offset:4px}
+.violet-reflection .site-header nav a,.violet-reflection .site-footer nav a{display:inline-flex;align-items:center;min-height:3rem;font-size:1rem;white-space:normal}
+.violet-reflection .site-header .wordmark,.violet-reflection .site-footer .wordmark{white-space:normal;overflow-wrap:anywhere}
+.violet-reflection .reflection-related li{margin-block:.5em}
+@media(max-width:48rem){.violet-reflection .reflection-hero{grid-template-columns:minmax(0,1fr)}.violet-reflection .reflection-hero figure{max-width:24rem}.violet-reflection .reflection-shell{padding-inline:clamp(.75rem,4vw,1.5rem)}}

@@ -38,3 +38,9 @@ The current prototype remains governed by `STORY-BIBLE.md` and `CHARACTER-BIBLE.
 3. Resolve Sebastian/Sebastien spelling from primary materials.
 4. Identify collaborators, commissioned assets, quotations, and third-party references.
 5. Preserve original versions without rewriting them to fit the current game.
+
+## Editorial companion — The Right to Live (26 December 2026)
+
+The owner supplied the published Wattpad chapter *The Spirit Walk to Understanding* under *The Legend of Lady Violet and Sebastian*. The surviving author-archive outline, *The Legend of Lady Violet and Sebastien*, has a verified file creation date of May 4, 2022. The chapter copy documents Violet's reflection on choice and restraint; the outline documents her constrained marriage contract and her father's eventual recognition of her right to choose. The source publication date and archival spelling remain unresolved; this is not a claim that the current interactive scene reproduces the chapter. The original story text and its existing creative references are preserved in the author's archive without reposting private documents or third-party media.
+
+[Read The Right to Live](../story/right-to-live.html), a separate non-canon editorial reflection beginning with those works and proceeding through 50 Ways and Violet's Revenge. The reflection compares independent public listening references, faith and legal safeguards; no affiliation, protected media, or changes to the story bible result.
