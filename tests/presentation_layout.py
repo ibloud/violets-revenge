@@ -50,6 +50,25 @@ def main():
                     else:
                         assert result["art"]["top"] >= result["copy"]["bottom"] - 1, "art follows copy on narrow screens"
                     assert result["scrollWidth"] <= result["viewport"] + 1, "page must reflow without horizontal overflow"
+                    link = page.locator("#story .section-heading a.text-link")
+                    for state in ("normal", "hover", "focus"):
+                        if state == "hover":
+                            link.hover()
+                        elif state == "focus":
+                            link.focus()
+                        contrast = link.evaluate("""node => {
+                            const fg = getComputedStyle(node);
+                            const bg = getComputedStyle(node.closest(".section-heading"));
+                            const lum = color => {const rgb = color.match(/[0-9.]+/g).slice(0,3).map(Number);
+                                return rgb.map(v=>v/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4)
+                                    .reduce((sum,v,i)=>sum+v*[.2126,.7152,.0722][i],0);};
+                            const values = [lum(fg.color), lum(bg.backgroundColor)].sort((a,b)=>b-a);
+                            return {ratio:(values[0]+.05)/(values[1]+.05), underline:fg.textDecorationLine.includes("underline"), href:node.getAttribute("href")};
+                        }""")
+                        print("story link", width, scale, state, contrast, flush=True)
+                        assert contrast["ratio"] >= 7, "paper link must strongly contrast against ivory"
+                        assert contrast["underline"], "link must be identifiable without color"
+                        assert contrast["href"] == "../story/right-to-live.html"
                     page.close()
             browser.close()
     finally:
