@@ -20,6 +20,10 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python -m py_compile violet_bot.py win_invite_endpoint.py
       - run: python -m pytest -q
+      - name: Check responsive pitch layout in installed Chrome
+        run: |
+          python -m pip install playwright==1.62.0
+          python tests/presentation_layout.py
 
   node-checks:
     runs-on: ubuntu-latest
