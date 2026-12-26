@@ -6,6 +6,18 @@
 - Signature palette centered on violet, red, and morgue steel tones.
 - **Theme:** Dominique identifies [“Rapid Fire Regret” on Suno](https://suno.com/s/FypHWFpJzxr1IkyR) as Violet’s theme. This records the track’s role in her character design; it does not claim the audio is integrated into the game build or cleared for a particular distribution.
 
+## Historical incarnation — Lady Violet (owner clarification, 26 December 2026)
+
+The earlier Lady Violet story originated in a Neo-Victorian airship role-playing context inspired by *Airship Pirates*, as confirmed by Dominique. This records a creative influence and does not adopt that game's setting, rules, characters, logos or intellectual property. The surviving original story and publication history still require source inventory.
+
+Lady Violet is a princess whose freedom is constrained by her responsibility for other people; Sébastien (Sebastien in the current interactive prototype) can rebel more openly. The bridge of the Nebuchadnezzar provides a useful scene reference: Violet is already attempting to leave the burning sky castle when he enters. His immediate goal is the airship and physical flight; hers is freedom from an assigned role, not merely a means of travel. They may share an objective without sharing a motive. A partnership must not become another means of ownership.
+
+- Historical scene and source boundaries: [The Lady Violet Lineage](LADY_VIOLET_LINEAGE.md).
+- Current interactive development scene: [50 Ways to Leave Another](https://loptrlab.com/50-ways.html), a separate prototype.
+- Visual references by era: [Violet character-generation sheet](VIOLET_CHARACTER_GENERATION_SHEET.md#visual-reference-register).
+
+The forensic examiner remains the distinct later character incarnation already specified above. Do not replace the approved Black woman's forensic portrait with the bridge image, infer a face/ethnicity/hair or final costume from its back-view silhouette, or automatically transport royal props, roles, or plot into the present game. No new act, mechanics, lore promotion, or change to established game canon is authorized by the origin clarification.
+
 ## The Guilty
 - Archetypes, not named individuals.
 - No face reveals, no backstories, no redemption arcs.
