@@ -1,6 +1,8 @@
 """Responsive smoke test for the existing public Violet pitch. CI only."""
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from threading import Thread
+from pathlib import Path
+import hashlib
 from playwright.sync_api import sync_playwright
 
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -70,6 +72,11 @@ def main():
                         assert contrast["underline"], "link must be identifiable without color"
                         assert contrast["href"] == "../story/right-to-live.html"
                     if width == 820 and scale == 100:
+                        source = Path("pitch/presentation.js").read_bytes()
+                        git_blob = str(len(source)).encode()
+                        version = hashlib.sha1(b"blob " + git_blob + b"\0" + source).hexdigest()[:12]
+                        script = page.locator('script[src^="./presentation.js"]').get_attribute("src")
+                        assert script == "./presentation.js?v=" + version, "script URL must change when calculator code changes"
                         def assert_money(**expected):
                             actual = {key: page.locator("#" + key).inner_text() for key in expected}
                             print("USD waterfall", actual, flush=True)
