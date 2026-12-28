@@ -13,6 +13,14 @@
 
 No new visual assets, commercial rights, 3D model, final rig or changes to the approved forensic portrait follow from this reference update. The bridge image is a separate source, not permission to reuse third-party game material.
 
+## The Grad Student — owner-approved wardrobe concept (28 December 2026)
+
+![Wardrobe study of a black Mortis-sigil T-shirt, two distinct black and dusk-violet hooded SOURCE CODE jackets (42 or 564), and their shared back.](../assets/images/grad-student-wardrobe-42-or-564.png)
+
+This AI-assisted development board extends the existing [Grad Student character and motorcycle study](../pitch/index.html#visual-development), using Dominique’s supplied reference art and original Mortis sigil. Owner direction: the black tee carries the sigil at center chest with a plain back; the jackets are **two selectable, separate variants**, 42 **or** 564, not a combined-number garment. Both use the same SOURCE CODE back, restrained red seam accents, and black/dusk-violet palette. This is a wardrobe reference for character development and continuity; it does not establish final garment construction, tall sizing, production-print artwork, manufacturing rights or story canon. The original sigil master remains the brand-identity authority; the illustrative mark in the board is not a substitute.
+
+The published retail adaptations are the relaxed print-on-demand [SOURCE CODE 42 dusk-violet zip hoodie](https://www.daddyslittlemortis.com/shop/p/source-code-42-dusk-violet-zip-hoodie) and [SOURCE CODE 564 dusk-violet zip hoodie](https://www.daddyslittlemortis.com/shop/p/source-code-564-dusk-violet-zip-hoodie). They do not represent a custom fitted Outrider or establish tall fit or protective performance. A new, separately generated silver engraved skull-and-scythe illustration is retained in the private apparel production archive. It is a distinct apparel graphic, not a replacement for the Mortis brand sigil; the print master is not distributed in this public character register. Purchase is optional and not a condition of participation. The prior character and prop identities remain unchanged. See [the existing asset license](../LICENSE-ASSETS.md).
+
 ## Non-negotiable visual identity
 - Violet remains the methodical, grief-driven forensics examiner / supernatural executioner established in the character bible. Preserve established violet, red, morgue-steel palette and existing approved likeness; do not invent new facial, ethnic, bodily, costume, age, or ancestry traits.
 - **Show a FIELD HOCKEY STICK clearly and fully in the full-body front, side and three-quarter reference views.** The prop is **not optional** and must not be cropped, hidden behind her body, substituted for a sword, dagger, scythe, walking cane, umbrella, ice-hockey stick, lacrosse stick or axe.
